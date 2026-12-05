@@ -1,7 +1,0 @@
-evaluation_set,model,threshold,accuracy,precision,recall,f1_score,business_cost_inr
-Validation,Logistic Regression,0.2,0.7271,0.4286,0.8155,0.5619,56400
-Validation,Random Forest,0.3,0.8,0.5241,0.7379,0.6129,53100
-Test,Logistic Regression - Selected,0.2,0.7521,0.4574,0.835,0.5911,51000
-Test,Random Forest - Benchmark,0.3,0.8,0.5248,0.7184,0.6066,54900
-Test,No Action,,0.7854,0.0,0.0,0.0,123600
-Test,Offer Everyone,,0.2146,0.2146,1.0,0.3534,113100
