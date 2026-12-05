@@ -1,4 +1,4 @@
-﻿# Tata Play Retention Co-pilot
+# Tata Play Retention Co-pilot
 
 ## Overview
 
@@ -106,13 +106,13 @@ The workflow includes:
 | Precision | 52.48% |
 | Recall | 71.84% |
 | F1-score | 60.66% |
-| Business cost | â‚¹54,900 |
+| Business cost | ₹54,900 |
 
 **Business impact:**
-- No-action baseline cost: â‚¹1,23,600
-- Offer-everyone baseline cost: â‚¹1,13,100
-- Model-based cost: â‚¹54,900
-- Savings against no action: â‚¹68,700
+- No-action baseline cost: ₹1,23,600
+- Offer-everyone baseline cost: ₹1,13,100
+- Model-based cost: ₹54,900
+- Savings against no action: ₹68,700
 
 **Deliverables:**
 - `partb/outputs/churn_model.joblib`
