@@ -1,4 +1,4 @@
-# Tata Play Retention Co-pilot
+﻿# Tata Play Retention Co-pilot
 
 ## Overview
 
@@ -35,26 +35,26 @@ python -m pip install -r requirements.txt
 python generate_data.py
 ```
 
-### 4. Part A — Clean data and run SQL
+### 4. Part A - Clean data and run SQL
 
 ```powershell
 python clean_data.py
 python run_sql.py
 ```
 
-### 5. Part B — Train the churn prediction model
+### 5. Part B - Train the churn prediction model
 
 ```powershell
 python train_churn_model.py
 ```
 
-### 6. Part C — Customer segmentation and retention prioritization
+### 6. Part C - Customer segmentation and retention prioritization
 
 ```powershell
 python partc\part_c_analysis.py
 ```
 
-### 7. Part D — Support Copilot
+### 7. Part D - Support Copilot
 
 ```powershell
 python extract_tickets.py
@@ -63,7 +63,7 @@ python rag_policy_assistant.py
 python copilot.py
 ```
 
-## Part A — Data Preparation and SQL Analysis
+## Part A - Data Preparation and SQL Analysis
 
 Part A covers data generation, data cleaning, database creation and SQL analysis.
 
@@ -84,7 +84,7 @@ Part A covers data generation, data cleaning, database creation and SQL analysis
 - `parta/data/tataplay.db`
 - `parta/sql/queries.sql`
 
-## Part B — Churn Prediction
+## Part B - Churn Prediction
 
 Part B uses machine learning to predict subscribers who are likely to churn.
 
@@ -106,19 +106,19 @@ The workflow includes:
 | Precision | 52.48% |
 | Recall | 71.84% |
 | F1-score | 60.66% |
-| Business cost | ₹54,900 |
+| Business cost | â‚¹54,900 |
 
 **Business impact:**
-- No-action baseline cost: ₹1,23,600
-- Offer-everyone baseline cost: ₹1,13,100
-- Model-based cost: ₹54,900
-- Savings against no action: ₹68,700
+- No-action baseline cost: â‚¹1,23,600
+- Offer-everyone baseline cost: â‚¹1,13,100
+- Model-based cost: â‚¹54,900
+- Savings against no action: â‚¹68,700
 
 **Deliverables:**
 - `partb/outputs/churn_model.joblib`
 - `partb/outputs/test_scores.csv`
 
-## Part C — Customer Segmentation and Retention Prioritization
+## Part C - Customer Segmentation and Retention Prioritization
 
 Part C groups subscribers into meaningful customer segments and identifies the highest-priority subscribers for retention.
 
@@ -138,7 +138,7 @@ The retention priority analysis selects the 15 subscribers with the highest esti
 - `partc/outputs/segments.csv`
 - `partc/outputs/retention_priority.csv`
 
-## Part D — Support Copilot: Prompts, Validation, Retrieval and Retention Briefs
+## Part D - Support Copilot: Prompts, Validation, Retrieval and Retention Briefs
 
 Part D combines structured LLM extraction, ticket classification, policy retrieval and retention brief generation.
 
@@ -193,9 +193,9 @@ Output: `partd/outputs/retention_briefs.jsonl`
 The project uses SQLite to store the cleaned Tata Play datasets.
 
 The database contains three tables:
-- `subscribers` � cleaned subscriber information.
-- `recharges` � cleaned recharge transaction records.
-- `plans` � subscription plan details.
+- `subscribers` – cleaned subscriber information.
+- `recharges` – cleaned recharge transaction records.
+- `plans` – subscription plan details.
 
 The `.db` file is a binary database file and cannot be previewed directly on GitHub. Download it and open it using DB Browser for SQLite to inspect the tables and records.
 
@@ -207,4 +207,5 @@ The trained Scikit-learn machine-learning pipeline is saved in Joblib format for
 The model includes preprocessing and the Random Forest classifier used to predict subscriber churn probabilities.
 
 The `.joblib` file is a binary model artifact and cannot be previewed directly on GitHub. Download it and load it using Python and Joblib to verify the trained pipeline.
+
 
