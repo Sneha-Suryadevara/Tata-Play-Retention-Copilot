@@ -188,3 +188,23 @@ Output: `partd/outputs/retention_briefs.jsonl`
 - The RAG system needs stronger grounding and improved handling of unanswerable questions.
 - The Copilot currently has a probability mismatch assertion that needs to be resolved.
 - Future improvements include production deployment, monitoring, improved retrieval and integration with live customer support systems.
+### SQLite Database (`parta/data/tataplay.db`)
+
+The project uses SQLite to store the cleaned Tata Play datasets.
+
+The database contains three tables:
+- `subscribers` – cleaned subscriber information.
+- `recharges` – cleaned recharge transaction records.
+- `plans` – subscription plan details.
+
+The `.db` file is a binary database file and cannot be previewed directly on GitHub. Download it and open it using DB Browser for SQLite to inspect the tables and records.
+
+
+### Trained ML Model (`partb/outputs/churn_model.joblib`)
+
+The trained Scikit-learn machine-learning pipeline is saved in Joblib format for reuse without retraining.
+
+The model includes preprocessing and the Random Forest classifier used to predict subscriber churn probabilities.
+
+The `.joblib` file is a binary model artifact and cannot be previewed directly on GitHub. Download it and load it using Python and Joblib to verify the trained pipeline.
+
